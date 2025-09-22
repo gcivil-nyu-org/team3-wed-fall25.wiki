@@ -4,27 +4,25 @@
 ### User Personas
 
 ### Epics
-##Tenants
-#Epic 1. Building Search & Profiles
+## Tenants
+# Epic 1. Building Search & Profiles
 As a tenant, I want to search for buildings by address, so that I can quickly find the property I’m interested in.
 As a tenant, I want to view a building profile with eviction history, so that I can assess whether the landlord has a record of displacing tenants.
 As a tenant, I want to see code violations and complaints for a building, so that I can judge the building’s safety and maintenance quality.
 As a tenant, I want to know who owns or manages a building, so that I understand who is responsible for its upkeep.
 As a tenant, I want affordability indicators, so that I can decide if an apartment is realistically within my budget.
-
-
-#Epic 2. Neighborhood Explorer
+# Epic 2. Neighborhood Explorer
 As a tenant, I want to see buildings plotted on a neighborhood map, so that I can compare multiple options visually.
 As a tenant, I want to overlay eviction and violation data on the map, so that I can identify safer or riskier areas.
 As a tenant, I want a housing inequality index across neighborhoods, so that I can understand broader equity issues when deciding where to rent.
-Epic 3. Community & Tenant Tools 
+# Epic 3. Community & Tenant Tools 
 As a tenant, I want to read reviews from other renters, so that I can learn from real tenant experiences.
 As a tenant, I want to leave a review and rating for a building, so that I can share my experience with others.
 As a tenant, I want to message other tenants, so that I can get advice and build trust before renting.
 As a tenant, I want a personal dashboard that saves my favorite buildings, so that I can easily revisit properties I’m considering.
 As a tenant, I want alerts when new violations or complaints are logged for buildings I follow, so that I stay updated on potential risks.
 
-Landlords
+## Landlords
 Epic 4. Portfolio Overview
 As a landlord, I want to see all my properties in one dashboard, so that I can easily manage and monitor my portfolio.
 As a landlord, I want to view occupancy status across my properties, so that I can quickly assess availability and tenant turnover.
