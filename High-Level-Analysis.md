@@ -1,5 +1,5 @@
 ### High-Level Context Diagram
-<img width="800" height="1130" alt="W3 - High-Level Context Diagram drawio (1)" src="https://github.com/user-attachments/assets/e88bd7d4-4352-4bb8-94a6-e5a549cd5546" />
+<img width="900" height="1271" alt="W3 - High-Level Context Diagram drawio (1)" src="https://github.com/user-attachments/assets/e88bd7d4-4352-4bb8-94a6-e5a549cd5546" />
 
 ### User Personas
 
