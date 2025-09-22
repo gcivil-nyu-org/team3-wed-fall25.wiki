@@ -2,6 +2,19 @@
 <img width="900" height="1271" alt="W3 - High-Level Context Diagram drawio (1)" src="https://github.com/user-attachments/assets/e88bd7d4-4352-4bb8-94a6-e5a549cd5546" />
 
 # User Personas
+## Tenants
+In our program, tenants are individuals or families searching for safe, affordable, and transparent housing. By registering on the platform, tenants gain access to detailed information about buildings and neighborhoods that helps them make informed choices before signing a lease.
+
+Tenants can search for buildings by address and view profiles that include eviction history, code violations, landlord or ownership details, and affordability indicators. They can also explore neighborhoods on an interactive map that overlays eviction and violation data, making it easier to identify safer or riskier areas.
+
+The platform also supports community knowledge-sharing. Tenants can read reviews from other renters, leave their own feedback and ratings, and connect with peers through messaging features to seek advice or build trust before renting. A personal dashboard lets tenants save favorite properties, track changes, and receive alerts when new violations or complaints are reported for buildings they follow.
+
+By combining transparency, accountability, and community, the platform empowers tenants to avoid unsafe or exploitative housing situations, make confident rental decisions, and contribute to a culture of fairness in the housing market.
+
+
+## Landlords
+
+## Administrators
 
 # Epics
 ## Tenants
