@@ -6,11 +6,11 @@
 # Epics
 ## Tenants
 ### Epic 1. Building Search & Profiles
-As a tenant, I want to search for buildings by address, so that I can quickly find the property I’m interested in.
-As a tenant, I want to view a building profile with eviction history, so that I can assess whether the landlord has a record of displacing tenants.
-As a tenant, I want to see code violations and complaints for a building, so that I can judge the building’s safety and maintenance quality.
-As a tenant, I want to know who owns or manages a building, so that I understand who is responsible for its upkeep.
-As a tenant, I want affordability indicators, so that I can decide if an apartment is realistically within my budget.
+- As a tenant, I want to search for buildings by address, so that I can quickly find the property I’m interested in.
+ -As a tenant, I want to view a building profile with eviction history, so that I can assess whether the landlord has a record of displacing tenants.
+ -As a tenant, I want to see code violations and complaints for a building, so that I can judge the building’s safety and maintenance quality.
+ -As a tenant, I want to know who owns or manages a building, so that I understand who is responsible for its upkeep.
+ -As a tenant, I want affordability indicators, so that I can decide if an apartment is realistically within my budget.
 ### Epic 2. Neighborhood Explorer
 As a tenant, I want to see buildings plotted on a neighborhood map, so that I can compare multiple options visually.
 As a tenant, I want to overlay eviction and violation data on the map, so that I can identify safer or riskier areas.
