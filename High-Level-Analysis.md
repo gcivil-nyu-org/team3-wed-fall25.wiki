@@ -3,7 +3,7 @@
 
 # User Personas
 ## Tenants
-In our program, tenants are individuals or families searching for safe, affordable, and transparent housing. By registering on the platform, tenants gain access to detailed information about buildings and neighborhoods that helps them make informed choices before signing a lease.
+Tenants are individuals or families searching for safe, affordable, and transparent housing. By registering on the platform, tenants gain access to detailed information about buildings and neighborhoods that helps them make informed choices before signing a lease.
 
 Tenants can search for buildings by address and view profiles that include eviction history, code violations, landlord or ownership details, and affordability indicators. They can also explore neighborhoods on an interactive map that overlays eviction and violation data, making it easier to identify safer or riskier areas.
 
@@ -13,8 +13,10 @@ By combining transparency, accountability, and community, the platform empowers 
 
 
 ## Landlords
+Landlords, including individuals, families, or property managers, use the platform to manage properties, ensure compliance, and build trust with tenants. A portfolio dashboard shows occupancy, financial performance, tenant turnover, and code violations, with alerts for new complaints. They can respond to reviews, flag inappropriate content, and show accountability. With insights, alerts, and communication tools, landlords operate more efficiently, improve tenant satisfaction, and strengthen their reputation.
 
 ## Administrators
+Administrators keep the platform safe and reliable through content moderation, data accuracy, and access control. They review flagged content, issue warnings or bans for violations, and ensure eviction and violation datasets remain accurate and up to date. They also manage roles and permissions, restricting sensitive tools to trusted staff. Through these responsibilities, administrators maintain fairness, trust, and smooth operation of the platform.
 
 # Epics
 ## Tenants
