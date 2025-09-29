@@ -4,4 +4,4 @@
 
 
 ## Deployment Diagram - With AWS
-<img width="1073" height="744" alt="W4 - Deployment Diagram drawio (1)" src="https://github.com/user-attachments/assets/f37e85af-05d5-464a-8d8e-2a32e43587e8" />
+<img width="900" height="624" alt="W4 - Deployment Diagram drawio (1)" src="https://github.com/user-attachments/assets/f37e85af-05d5-464a-8d8e-2a32e43587e8" />
